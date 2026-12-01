@@ -173,7 +173,7 @@ const hotStarters = {
   items: [
     {
       name: "S&T Fries",
-      price: "$14.99",
+      price: "$9.99",
       desc: "Crispy French fries with our house seasoning.",
     },
     {
